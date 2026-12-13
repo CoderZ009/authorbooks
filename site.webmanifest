@@ -1,0 +1,28 @@
+{
+  "name": "Pulkit Khatri — Author",
+  "short_name": "Pulkit Khatri",
+  "description": "Official website of Pulkit Khatri, author of kids bedtime stories, thrillers and fiction.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0d0d0d",
+  "theme_color": "#c9a84c",
+  "icons": [
+    {
+      "src": "/assets/images/icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/images/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/images/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

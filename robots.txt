@@ -1,0 +1,20 @@
+User-agent: *
+
+# Allow public pages
+Allow: /$
+Allow: /releases
+Allow: /about
+Allow: /contact
+Allow: /book
+Allow: /sitemap.xml
+Allow: /assets/
+Allow: /site.webmanifest
+
+# Block private areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /includes/
+Disallow: /db/
+Disallow: /generate_sitemap.php
+
+Sitemap: https://authorbooks.gt.tc/sitemap.xml
